@@ -45,5 +45,4 @@ Vanuit Groningen bouw ik aan modulaire webapplicaties, interactieve platformen e
 ---
 
 ### 📫 Contact
-- 🌐 Website: [northlabs.nl](https://northlabs.nl) *(pas aan indien nodig)*
 - 💼 LinkedIn: [Sander Bloem](https://linkedin.com) *(voeg je eigen link toe)*
